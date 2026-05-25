@@ -2,6 +2,17 @@
 
 A simple microservices demo built with Spring Boot and Eureka service discovery, made for my class project.
 
+---
+
+## Presentation
+
+[View slides on Canva](https://canva.link/394i4otjsxuqj8l)
+ 
+## Screenshots
+ 
+![Client - on 7070 port](client.png)
+![Streaming - on 7171, 7172...](streaming.png)
+ 
 ## Services
 
 | Service | Port | What it does |
