@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MyRead</title>
+  <meta name="title" content="Book that I read.">
+  <meta name="description"
+        content="The unforgettable novel of a childhood in a sleepy Southern town and the crisis of conscience that rocked it.">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" th:href="@{/favicon.svg}" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" th:href="@{/style.css}">
+  
+  <!-- Preload Cover Image -->
+  <link rel="preload" as="image" th:href="@{/images/cover.jpg}">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="container">
+      <a th:href="@{/#}" class="logo">MyRead</a>
+      <nav class="navbar" data-navbar>
+        <ul class="navbar-list">
+          <li class="navbar-item"><a th:href="@{/#home}" class="navbar-link" data-nav-link>Home</a></li>
+          <li class="navbar-item"><a th:href="@{/#chapters}" class="navbar-link" data-nav-link>Chapters</a></li>
+          <li class="navbar-item"><a th:href="@{/#preview}" class="navbar-link" data-nav-link>Preview</a></li>
+          <li class="navbar-item"><a th:href="@{/#author}" class="navbar-link" data-nav-link>Author</a></li>
+          <li class="navbar-item"><a th:href="@{/#achievements}" class="navbar-link" data-nav-link>Achievements</a></li>
+          <li class="navbar-item"><a th:href="@{/#contact}" class="navbar-link" data-nav-link>Contact</a></li>
+          <!-- new Play link -->
+          <li class="navbar-item">
+            <a th:href="@{'/play?title=ToKillaMockingbird1962'}"
+              class="navbar-link play-link" data-nav-link>
+              <ion-icon name="play-outline"></ion-icon>
+              <span class="play-text">Movie version</span>
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+      <button class="nav-toggle-btn" aria-label="toggle menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true" class="open"></ion-icon>
+        <ion-icon name="close-outline" aria-hidden="true" class="close"></ion-icon>
+      </button>
+    </div>
+  </header>
+
+
+  <main>
+    <article>
+
+      <!--  -->
+      <!-- BOOK SECTION -->
+      <!--  -->
+      <section class="section book" id="home" aria-label="home">
+        <div class="container">
+          <div class="book-content">
+            <p class="section-subtitle">Masterpiece of American literature</p>
+            <h1 class="h1 book-title">"To Kill a Mockingbird"</h1>
+            <p class="section-text">
+              The unforgettable novel of a childhood in a sleepy Southern town 
+              and the crisis of conscience that rocked it.
+            </p>
+          </div>
+
+          <div class="book-banner has-before">
+            <img th:src="@{/images/cover.jpg}" width="431" height="596"
+              alt="To Kill a Mockingbird" class="w-100">
+          </div>
+
+        </div>
+      </section>
+
+      
+      <!--  -->
+      <!-- CHAPTERS -->
+      <!--  -->
+      <section class="section chapters" id="chapters">
+        <div class="container">
+
+          <p class="section-subtitle">Chapters</p>
+
+          <h2 class="h2 section-title has-underline">
+            Timeline of Events
+          </h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="chapter-card">
+                <p class="card-subtitle">Chapter 01-02</p>
+                <h3 class="h3 card-title">1933 Summer and September</h3>
+                <p class="card-text">
+                  Dill arrives and befriends Scout and Jem.
+                  <br>Scout begins school.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="chapter-card">
+                <p class="card-subtitle">Chapter 04-07-07-08</p>
+                <h3 class="h3 card-title">1934 Spring and Winter</h3>
+                <p class="card-text">
+                  The children begin finding gifts in the knot-hole.
+                  <br>Knot-hole is cemented.
+                  <br>Tom Robinson is arrested.
+                  <br>Miss Maudie's house burns down.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="chapter-card">
+                <p class="card-subtitle">Chapter 10-11-14</p>
+                <h3 class="h3 card-title">1935 February, Spring, Summer</h3>
+                <p class="card-text">
+                  Atticus shoots the rabid dog.
+                  <br>Mrs. Dubose dies.
+                  <br>Dill runs away from home and comes to Maycomb.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="chapter-card">
+                <p class="card-subtitle">Chapter 15-16-21</p>
+                <h3 class="h3 card-title">1935 Summer, July/August</h3>
+                <p class="card-text">
+                  The Finches stop the lynch mob.
+                  <br>Tom Robinson's trial begins.
+                  <br>Tom Robinson is found guilty.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="chapter-card">
+                <p class="card-subtitle">Chapter 24-28</p>
+                <h3 class="h3 card-title">1935 August, September, October</h3>
+                <p class="card-text">
+                  Tom Robinson is shot trying to escape.
+                  <br>Boo saves Scout and Jem from Bob Ewell's Halloween attack.
+                </p>
+              </div>
+            </li>
+            
+          </ul>
+        </div>
+      </section>
+
+
+      <!--  -->
+      <!-- PREVIEW -->
+      <!--  -->
+      <section class="section preview" aria-label="preview">
+        <div class="container">
+          <p class="section-subtitle">Chapter Preview</p>
+          <h2 class="h2 section-title has-underline">
+            Read chapter summaries
+          </h2>
+
+          <ul class="tab-list">
+            <li>
+              <div class="tab-card active" data-tab-card>
+                <h3 class="h3 tab-text">Chapter 02-04</h3>
+                <img th:src="@{/images/preview-1.jpg}" width="820" height="630" loading="lazy" alt="Chapter 1"
+                  class="w-100">
+              </div>
+            </li>
+            <li>
+              <div class="tab-card" data-tab-card>
+                <h3 class="h3 tab-text">Chapter 07</h3>
+                <img th:src="@{/images/preview-2.jpg}" width="820" height="630" loading="lazy" alt="Chapter 2"
+                  class="w-100">
+              </div>
+            </li>
+            <li>
+              <div class="tab-card" data-tab-card>
+                <h3 class="h3 tab-text">Chapter 10</h3>
+                <img th:src="@{/images/preview-3.jpg}" width="820" height="630" loading="lazy" alt="Chapter 3"
+                  class="w-100">
+              </div>
+            </li>
+            <li>
+              <div class="tab-card" data-tab-card>
+                <h3 class="h3 tab-text">Chapter 14</h3>
+                <img th:src="@{/images/preview-4.jpg}" width="820" height="630" loading="lazy" alt="Chapter 4"
+                  class="w-100">
+              </div>
+            </li>
+            <li>
+              <div class="tab-card" data-tab-card>
+                <h3 class="h3 tab-text">Chapter 28</h3>
+                <img th:src="@{/images/preview-5.jpg}" width="820" height="630" loading="lazy" alt="Chapter 5"
+                  class="w-100">
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+
+
+      <!--  -->
+      <!-- AUTHOR -->
+      <!--  -->
+      <section class="section author" id="author">
+        <div class="container">
+          <figure class="author-banner img-holder" style="--width: 700; --height: 720;">
+            <img th:src="@{/images/author.jpg}" width="700" height="720" loading="lazy" alt="Harper Lee"
+              class="img-cover">
+          </figure>
+          <div class="author-content">
+            <p class="section-subtitle">The Author</p>
+            <h2 class="h2 section-title">Harper Lee</h2>
+            <p class="author-name">Genre: Literature 
+              <br>Fiction Literary movement: Southern Gothic</p>
+            <div class="section-text">
+              Nelle Harper Lee (April 28, 1926 - February 19, 2016) 
+              was an American novelist whose 1960 novel To Kill a Mockingbird 
+              won the 1961 Pulitzer Prize and became a classic of 
+              modern American literature. She assisted her close friend Truman Capote in his 
+              research for the book In Cold Blood (1966). Her second and final novel, 
+              Go Set a Watchman, was an earlier draft of Mockingbird, set at a later 
+              date, that was published in July 2015 as a sequel.
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!--  -->
+      <!-- ACHIEVEMENT -->
+      <!--  -->
+      <section class="section achievement" id="achievements" aria-label="achievement">
+        <div class="container">
+
+          <p class="section-subtitle">14 wins &amp; 16 nominations</p>
+          <h2 class="h2 section-title has-underline">Honor &amp; Awards Achieved</h2>
+          <ul class="grid-list">
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-1.jpg}" width="450" height="300" loading="lazy" 
+                  alt="Lee being awarded the Presidential Medal of Freedom, November 5, 2007"
+                    class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath"
+                    class="abs-img">
+                  <h3 class="h3 card-title">Awarded</h3>
+                  <p class="card-text">
+                    President George W. Bush awards the Presidential Medal of Freedom to author 
+                    Harper Lee during a ceremony Monday, Nov. 5, 2007, in the East Room. 
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-2.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Academy Awards" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">Academy Awards, USA</h3>
+                  <p class="card-text">
+                    Won 2 Oscars: Best Actor (Gregory Peck), Best Adapted Screenplay (Horton Foote).
+                    Nominated for Best Picture, Best Director (Robert Mulligan), and Best Art Direction.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-3.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Golden Globe Awards" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">Golden Globe Awards</h3>
+                  <p class="card-text">
+                    Won 3 awards: Best Actor – Drama (Gregory Peck), Best Original Score (Elmer Bernstein),
+                    and Best Film Promoting International Understanding.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-4.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Directors Guild Award" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">Directors Guild of America Awards</h3>
+                  <p class="card-text">
+                    Nominated for Outstanding Directorial Achievement in Motion Pictures (Robert Mulligan).
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-5.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Editors Award" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">American Cinema Editors Awards</h3>
+                  <p class="card-text">
+                    Nominated for Best Edited Feature Film (Aaron Stell).
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-6.jpg}" width="450" height="300" loading="lazy" 
+                      alt="BAFTA" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">British Academy Film Awards</h3>
+                  <p class="card-text">
+                    Nominated for Best Film and Best Foreign Actor (Gregory Peck).
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-7.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Film Registry" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">National Film Preservation Board</h3>
+                  <p class="card-text">
+                    Inducted into the National Film Registry.
+                  </p>
+                </div>
+              </div>
+            </li>
+            
+            <li>
+              <div class="achievement-card">
+                <figure class="card-banner img-holder" style="--width: 450; --height: 300;">
+                  <img th:src="@{/images/achievement-8.jpg}" width="450" height="300" loading="lazy" 
+                      alt="Writers Guild" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <img th:src="@{/images/wreath.svg}" width="100" height="100" loading="lazy" alt="wreath" class="abs-img">
+                  <h3 class="h3 card-title">Writers Guild of America Awards</h3>
+                  <p class="card-text">
+                    Won Best Written American Drama (Horton Foote).
+                  </p>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+      <!--  -->
+      <!-- CONTACTS -->
+      <!--  -->
+      <section class="section contact" id="contact" aria-label="contact">
+        <div class="container">
+          <p class="section-subtitle">Contact</p>
+          <h2 class="h2 section-title has-underline">Write me anything</h2>
+          <div class="wrapper">
+            <form action="#" class="contact-form">
+              <label>
+                <input type="text" name="name" placeholder="Your Name" required class="input-field">
+              </label>
+              <label>
+                <input type="email" name="email_address" placeholder="Your Email" required class="input-field">
+              </label>
+              <label>
+                <input type="text" name="subject" placeholder="Subject" required class="input-field">
+              </label>
+              <label>
+                <textarea name="message" placeholder="Your Message" class="input-field"></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary">Send Now</button>
+            </form>
+            <ul class="contact-card">
+              <li>
+                <p class="card-title">Email:</p>
+                <a href="mailto:b231910007@must.edu.mn" class="card-link">b231910007@must.edu.mn</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+  <!--  -->
+  <!-- FOOTER -->
+  <!--  -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a th:href="@{/#}" class="logo">MyRead</a>
+        <ul class="footer-list">
+          <li><a th:href="@{/#home}" class="footer-link">Home</a></li>
+          <li><a th:href="@{/#chapters}" class="footer-link">Chapters</a></li>
+          <li><a th:href="@{/#preview}" class="footer-link">Preview</a></li>
+          <li><a th:href="@{/#author}" class="footer-link">Author</a></li>
+          <li><a th:href="@{/#achievements}" class="footer-link">Achievements</a></li>
+          <li><a th:href="@{/#contact}" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; B231910007</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 
+    - custom js link
+  -->
+  <script th:src="@{/script.js}" defer></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
